@@ -37,6 +37,7 @@
     unpins-lib.lib.mkStandaloneFlake {
       inherit self;
       name = "cpio";
+      license = "GPL-3.0-or-later";
 
       engine = "unpin-llvm";
       multicall = {
